@@ -6,12 +6,13 @@ An analysis of **99,441 historical Brazilian e-commerce orders** examining misse
 
 ## Explore the project
 
+- [View the interactive Tableau Public dashboard](https://public.tableau.com/app/profile/satyam.sinha1026/viz/olist_delivery_dashboard_17969727715700/DeliveryOverview)
 - [Analysis notebook with outputs](notebooks/01_data_understanding.ipynb)
 - [Seven SQL examples](sql/)
 - [Downloadable Tableau workbook](dashboards/olist_delivery_dashboard_fixed.twbx) — download the file and open it in Tableau Public/Desktop. GitHub does not render the interactive dashboard.
 - [Dataset: Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 
-The analysis and local dashboard are implemented. A hosted Tableau Public link has not yet been added.
+The dashboard is published on Tableau Public. The live version currently retains the original KPI title layout; the downloadable workbook includes later KPI sizing adjustments.
 
 ## Key findings
 
@@ -79,18 +80,16 @@ The `.twbx` contains an embedded data extract. Raw CSVs, generated CSVs, local D
 
 ## Run locally
 
-Use Python 3.11+ and Git. Until the analysis pull request is merged, clone its branch:
+Use Python 3.11+ and Git. Clone the repository:
 
 ```bash
-git clone --branch completed-analysis https://github.com/Satyam-2704/olist-delivery-analytics.git
+git clone https://github.com/Satyam-2704/olist-delivery-analytics.git
 cd olist-delivery-analytics
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
-
-After merging, the analysis is also available on `main`.
 
 Download the source dataset and extract these original files directly into `data/raw/`:
 
